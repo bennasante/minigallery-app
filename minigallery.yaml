@@ -1,0 +1,14 @@
+
+services:
+  minigallery:
+    image: bennasante/minigallery:1.1
+    container_name: minigallery
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./uploads:/app/static/uploads
+    environment:
+      UPLOAD_FOLDER: /app/static/uploads
+      DEBUG: "False"
+      APP_ENV: Development
+    restart: no

@@ -1,0 +1,31 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+venv/
+env/
+
+# Ignore local environment config files
+.env
+*.log
+
+# Ignore OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore version control
+.git/
+.gitignore
+
+# Ignore Docker build cache or output
+*.tar
+*.bak
+*.tmp
+
+# Ignore uploaded media (you’ll recreate it inside the container)
+static/uploads/
